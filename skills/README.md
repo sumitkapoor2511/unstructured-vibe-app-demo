@@ -1,0 +1,1 @@
+# Legacy scratch skill placeholder
